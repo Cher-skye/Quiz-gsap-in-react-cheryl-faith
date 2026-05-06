@@ -1,0 +1,115 @@
+.sec27 {
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-image: url(https://d3o31au25zfcly.cloudfront.net/newfileadmin/usp/hot/hot-60i/sec5/pc/sec5-background-image.webp);
+    background-size: cover;
+    height: 98vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.sec27-swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.box1,
+.box2 {
+    width: 100%;
+    text-align: center;
+    position: relative;
+    padding-top: 75px;
+}
+
+.image {
+    margin-left: -570px;
+    margin-top: 50px;
+    position: relative;
+}
+
+.abu,
+.abu2 {
+    width: 880px;
+    z-index: 1;
+    position: absolute;
+    margin-left: -170px;
+    margin-top: 82px;
+}
+
+.abu2 {
+    margin-top: 95px;
+}
+
+.tab1 {
+    width: 510px;
+    z-index: 3;
+    position: absolute;
+}
+
+.tab2 {
+    width: 645px;
+    z-index: 3;
+    position: absolute;
+}
+
+.shad {
+    position: absolute;
+    z-index: 2;
+    width: 510px;
+    margin-top: 55px;
+    margin-left: 120px;
+    filter: brightness(83%);
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+p {
+    font-size: 1rem;
+}
+
+sup {
+    color: #787878;
+    font-size: 0.65rem;
+}
+
+.sec27 .swiper-pagination {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    z-index: 10;
+}
+
+.sec27 .swiper-pagination-bullet {
+    width: 14px;
+    height: 14px;
+    border-radius: 999px;
+    background-color: #9e9e9e;
+    opacity: 1;
+    margin: 0 !important;
+    transition: width 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+        background-color 0.35s ease;
+}
+
+.sec27 .swiper-pagination-bullet-active {
+    width: 97px;
+    background-color: #ff9030;
+}
+
+.swiper-pagination {
+    bottom: 100px !important;
+}
